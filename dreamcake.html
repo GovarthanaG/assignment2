@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Delicious Cakes for Every Occasion!">
+    <meta name="author" content="Dream Cake House">
+    <title>Dream Cake House</title>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fff8f9;
+            color: #333;
+        }
+        header {
+            background: url('https://images.unsplash.com/photo-1601979039920-b55f1dab5dff?auto=format&fit=crop&w=1350&q=80') center/cover no-repeat;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+            background-color: #ff85a2;
+        }
+        header h1 {
+            font-family: 'Pacifico', cursive;
+            font-size: 4em;
+            margin: 0;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+        }
+        header p {
+            font-size: 1.5em;
+            margin-top: 10px;
+        }
+        nav {
+            background-color: #fcbad3;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        nav a {
+            text-decoration: none;
+            color: #333;
+            margin: 0 20px;
+            font-size: 1.2em;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            color: #fff;
+        }
+        section {
+            padding: 50px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+        .menu ul {
+            list-style-type: none;
+            padding: 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+        .menu li {
+            background-color: #ffe4ec;
+            padding: 15px;
+            border-radius: 12px;
+            font-size: 1.2em;
+            text-align: center;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+        }
+        /* Slideshow container */
+        .slideshow-container {
+            position: relative;
+            max-width: 1000px;
+            margin: auto;
+            overflow: hidden;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+        .mySlides {
+            display: none;
+        }
+        .slideshow-container img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            border-radius: 15px;
+        }
+        /* Dots */
+        .dots {
+            text-align: center;
+            margin-top: 15px;
+        }
+        .dot {
+            height: 15px;
+            width: 15px;
+            margin: 0 5px;
+            background-color: #bbb;
+            border-radius: 50%;
+            display: inline-block;
+            transition: background-color 0.6s ease;
+        }
+        .active {
+            background-color: #d36e7b;
+        }
+        .contact-info li {
+            list-style: none;
+            margin: 10px 0;
+            font-size: 1.2em;
+        }
+        .contact-info i {
+            margin-right: 10px;
+            color: #d36e7b;
+        }
+        footer {
+            background-color: #fcbad3;
+            text-align: center;
+            padding: 20px;
+            font-size: 1.1em;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Dream Cake House</h1>
+        <p>Delicious Cakes for Every Occasion!</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="home">
+        <h2>Welcome to Dream Cake House!</h2>
+        <p>We specialize in delightful cakes for birthdays, weddings, and every celebration. Baked fresh daily with the finest ingredients, our cakes make your moments even sweeter.</p>
+    </section>
+
+    <section id="menu">
+        <h2>Our Menu</h2>
+        <div class="menu">
+            <ul>
+                <li>🍫 Chocolate Cake - 450rs</li>
+                <li>🍦 Vanilla Cake - 480rs</li>
+                <li>❤️ Red Velvet Cake - 650rs</li>
+                <li>🍓 Fruit Cake - 550rs</li>
+                <li>🧀 Cheesecake - 430rs</li>
+                <li>💍 Wedding Cake - Custom Pricing</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <h2>Gallery</h2>
+        <div class="slideshow-container">
+            <div class="mySlides fade">
+                <img src="https://media.istockphoto.com/id/1370520449/photo/slice-of-chocolate-cake-with-glaze.jpg?s=612x612&w=0&k=20&c=KK-h7w4l0FNA0YMWvkr1X8UrAAB77z0f5tTByBYgReM=" alt="Chocolate Cake">
+            </div>
+            <div class="mySlides fade">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_YQHYLyCZ7fplGIzxDmQcuMTtAhRAJ5qsRA&s" alt="Vanilla Cake">
+            </div>
+            <div class="mySlides fade">
+                <img src="https://media.istockphoto.com/id/1316080097/photo/red-velvet-cake-with-blueberries-on-white-plate-over-dark-green-background.jpg?s=612x612&w=0&k=20&c=Cou2v3YzeNXdPs2OZWPysfdc18mPy0IbPox0SWJXVX4=" alt="Red Velvet Cake">
+            </div>
+            <div class="mySlides fade">
+                <img src="https://www.bakinglikeachef.com/wp-content/uploads/fresh-fruit-cake.jpg" alt="Fruit Cake">
+            </div>
+            <div class="mySlides fade">
+                <img src="https://www.marthastewart.com/thmb/m6R1D2iuHvVxM8u7RJz7c-Us8Rg=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/MSL-865202-new-york-cheesecake-hero-horiz-0723-84e3c796119d408581d1ef4d02d801cd.jpg" alt="Cheesecake">
+            </div>
+        </div>
+        <div class="dots">
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>We’d love to hear from you! Place your order or ask any questions:</p>
+        <ul class="contact-info">
+            <li><i class="fas fa-phone"></i> Phone: 8756496541</li>
+            <li><i class="fas fa-envelope"></i> Email: dreamcakehouse@gmail.com</li>
+            <li><i class="fas fa-map-marker-alt"></i> Address: 345, Maura Complex, 2nd Floor, Erode, Tamil Nadu</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Dream Cake House. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        let slideIndex = 0;
+        showSlides();
+
+        function showSlides() {
+            let i;
+            let slides = document.getElementsByClassName("mySlides");
+            let dots = document.getElementsByClassName("dot");
+            for (i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
+            slideIndex++;
+            if (slideIndex > slides.length) {slideIndex = 1}
+            for (i = 0; i < dots.length; i++) {
+                dots[i].className = dots[i].className.replace(" active", "");
+            }
+            slides[slideIndex-1].style.display = "block";
+            dots[slideIndex-1].className += " active";
+            setTimeout(showSlides, 3000);
+        }
+    </script>
+</body>
+</html>
